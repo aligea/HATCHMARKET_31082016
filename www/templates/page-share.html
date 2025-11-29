@@ -1,0 +1,218 @@
+<style>
+  .pageNavWrapper {
+    display: block;
+    width: 90%;
+    margin: 10px auto;
+  }
+
+  #sharePageNav {
+    display: block;
+    width: 100%;
+    list-style: none;
+  }
+
+    #sharePageNav li {
+      float: left;
+      display: inline-block;
+      border: 1px solid #fff;
+      border-collapse: separate;
+      border-left: none;
+      width: 50%;
+    }
+
+      #sharePageNav li:first-child {
+        border-left: 1px solid #fff;
+        border-top-left-radius: 10px;
+        border-bottom-left-radius: 10px;
+      }
+
+        #sharePageNav li:first-child a {
+          border-top-left-radius: 10px;
+          border-bottom-left-radius: 10px;
+        }
+
+      #sharePageNav li:last-child {
+        border-right: 1px solid #fff;
+        border-top-right-radius: 10px;
+        border-bottom-right-radius: 10px;
+      }
+
+        #sharePageNav li:last-child a {
+          border-top-right-radius: 10px;
+          border-bottom-right-radius: 10px;
+        }
+
+      #sharePageNav li a {
+        float: left;
+        color: #fff;
+        font-size: 12px;
+        line-height: 1;
+        text-align: center;
+        display: block;
+        width: 100%;
+        padding: 7px 5px;
+      }
+
+      #sharePageNav li.active a {
+        background: #f7b81f;
+      }
+
+  @media only screen and (min-width: 768px) {
+    #sharePageNav li a {
+      font-size: x-large;
+    }
+
+    #sharePageNav li,
+    #sharePageNav li:last-child,
+    #sharePageNav li:first-child {
+      border-width: 4px;
+    }
+  }
+
+  .box-title {
+    display: block;
+    background: #f7b81f;
+    padding: 5px;
+    line-height: 10px;
+    font-size: 10px;
+    margin: 0 20px;
+    border-radius: 5px;
+    margin-top: -160px;
+  }
+
+  .imgFrame {
+    height: 150px;
+    background-color: #f5eec4;
+    border-radius: 10px;
+    padding-top: 10px;
+  }
+
+  #changeIslandButton, #saveImgBtn {
+    display: inline-block;
+    padding: 5px 10px;
+    background: #FEBB2F;
+    border-radius: 10px;
+    color: #fff;
+    font-size: 12px;
+    line-height: 1;
+    border-color: none;
+    box-shadow: none;
+  }
+
+  button, .button {
+    font-family: inherit;
+    background: none;
+    border: none;
+    box-shadow: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  #share_container {
+    text-align: center;
+  }
+
+  #shareItemList {
+    text-align: center;
+  }
+
+    #shareItemList ul {
+      color: #000;
+      display: inline-block;
+      list-style: none;
+      width: 250px;
+      height: 250px;
+      margin-left: auto;
+      margin-right: auto;
+      margin: 0;
+    }
+
+  #shareItemList ul li {
+        display: flex;
+        background: #F7B81F;
+        text-align: left;
+        height: 10%;
+        line-height: 1;
+        font-size: 12px;
+        justify-content: center;
+        flex-direction: column;
+        padding: 0 10px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+        border-radius: 5px;
+  }
+  
+  #shareItemList ul li:nth-child(2n+1) {
+    background-color: #F5EEC4;
+  }
+
+  #share_container .activated {
+    transform: scale(0.9);
+  }
+
+  #shareRenderer {
+    width: 250px;
+    height: 250px;
+    background-color: none;
+    display: block;
+    margin: 0 auto;
+  }
+
+  #socmedIconWrapper {
+    display: block;
+    text-align: center;
+    margin: 10px 0;
+  }
+
+    #socmedIconWrapper img {
+      width: 30px;
+      margin: 0 5px;
+    }
+</style>
+
+<div ng-controller="ShareCtrl">
+  <section class="titleWrapper">Share</section>
+  <div class="pageNavWrapper" align="center">
+    <ul class="pageNav" id="sharePageNav">
+      <li class="active" id="shareTab-1"><a ng-click="setPage(1)">Share</a></li>
+      <li id="shareTab-2"><a ng-click="setPage(2)">Result</a></li>
+    </ul>
+    <div style="clear:both;"></div>
+  </div>
+
+
+  <div>
+    <div id="sharePage-1" class="sharePageContent" style="padding:5px 10px;">
+      <div style="font-size:12px;color:#fff;margin-bottom:5px;text-align: center;">
+        Choose Charater : <span id="changeIslandButton" on-tap="changeIsland()">{{selectedIsland.name}}</span>
+      </div>
+      <div id="share_container">
+        <div id="shareRenderer" ng-show="isDisplayCode" on-tap="showCharList()">
+          
+        </div>
+        <div id="shareItemList" ng-show="!isDisplayCode">
+          <ul id="shareCharList">
+            <li ng-repeat="char in shareChars track by $index" ng-click="showEggCode(char.code)">
+              <div>{{char.nickname}}</div>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div id="socmedIconWrapper">
+        <div>Share to your social media </div>
+
+        <img src="asset/img/share/icon_fb.png" on-tap="sharetoFb()" />
+        <img src="asset/img/share/icon_ig.png" on-tap="sharetoIg()" />
+        <img src="asset/img/share/icon_twitter.png" on-tap="sharetoTwit()" />
+        <img src="asset/img/share/icon_wa.png" on-tap="sharetoWa()" />
+        <img src="asset/img/share/icon_other.png" on-tap="shareVia()" />
+        <div style="margin:0;"><button style="margin:0;" type="button" id="saveImgBtn" on-tap="saveThis()">Save To Gallery</button></div>
+      </div>
+    </div>
+    <div id="sharePage-2" class="sharePageContent" style="display:none;">
+      hal -2
+    </div>
+  </div>
+</div>

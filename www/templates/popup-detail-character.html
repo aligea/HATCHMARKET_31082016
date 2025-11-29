@@ -1,0 +1,46 @@
+﻿<style>
+#modalChar td{
+    text-align:left;
+}
+#charOkButton{
+    display:inline-block;
+    background-color: #F7B81F;
+    padding:10px 30px;
+    margin-top:20px;
+    min-width:50px;
+}
+#inputNicknameForm.onKeyboardShow{
+    position:absolute;
+    top:25%;
+    display:block;
+    text-align:center;
+    width:100%;
+}
+</style>
+<ion-modal-view>
+    <div id="modalChar" class="bg-gradient" style="position: absolute;height:100%;text-align:center;padding-top:10px;">
+        <div style="font-size:larger;letter-spacing:2px;">Congratulation ! </div>
+        <div style="margin:5px;">You've got</div>
+        <div style="margin-top:20px;margin-bottom:5px;">{{hatchedChar.name}}</div>
+        <img ng-src="{{hatchedChar.level}}" style="width:auto;height:16px;" />
+        <div style="font-size:smaller;">{{hatchedChar.type}}</div>
+      
+
+        <img id="hatchedCharImg" style="width:auto;height:100px;" />
+
+        
+    <div style="text-align:center;margin-bottom:10px;">
+        <!--<div id="charOkButton" class="clickable" ng-click="closeDetailChar()">OK</div>-->
+      <form id="inputNicknameForm" class="" ng-submit="onSumitNickname()" novalidate>
+        <label class="item-floating-label" style="text-align:center;display:block;">
+          <span class="input-label" style="display:inline-block;margin-left:auto;margin-right:auto;color:#fff;">Nickname :</span>
+          <input type="text" placeholder="Nickname" ng-trim="false" ng-change="data.nickname = data.nickname.split(' ').join('')" 
+          id="nicknameInputText" ng-model="data.nickname" style="text-transform: uppercase;margin:0 auto;padding-left:5px;padding-right:5px;width:200px;text-align:center;" maxlength="10" ng-minlength="1" ng-maxlength="10" required>
+        </label>
+        <button class="button button-positive" type="submit" ng-disabled="inputNicknameForm.$invalid" style="margin-top:10px;">OK</button>
+      </form>
+    </div>
+    
+    <!--<img style="height:150px;width:auto;" src="asset/img/1-01.jpg" />-->
+    </div>
+</ion-modal-view>

@@ -1,0 +1,27 @@
+
+skeleton.png
+size: 512,512
+format: RGBA8888
+filter: Nearest,Nearest
+repeat: none
+Body
+  rotate: false
+  xy: 0, 0
+  size: 178, 178
+  orig: 178, 178
+  offset: 0, 0
+  index: -1
+Disc
+  rotate: false
+  xy: 291, 432
+  size: 180, 37
+  orig: 180, 37
+  offset: 0, 0
+  index: -1
+Frame
+  rotate: false
+  xy: 0, 178
+  size: 291, 291
+  orig: 291, 291
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,167 @@
+{
+"skeleton": { "hash": "AqdEJWOYrgjxJQHfr0XoExvImGw", "spine": "3.4.02", "width": 237.44, "height": 318.88, "images": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "Body", "parent": "root", "length": 444.32, "rotation": -87.32, "x": -35.83, "y": 453.03, "scaleX": 0.4, "scaleY": 0.4 },
+	{ "name": "Fire", "parent": "Body", "length": 108.98, "rotation": -88.63, "x": -24.59, "y": -151.33 },
+	{ "name": "Head", "parent": "Body", "length": 239.05, "rotation": -138.02, "x": -10.95, "y": -0.38 },
+	{ "name": "Wing", "parent": "Body", "length": 152.81, "rotation": 100.41, "x": 0.67, "y": 41.56 }
+],
+"slots": [
+	{ "name": "Body Only", "bone": "Body", "attachment": "Body Only" },
+	{ "name": "Head 1", "bone": "Head", "attachment": "Head 4" },
+	{ "name": "Wing 1", "bone": "Wing", "attachment": "Wing 1" },
+	{ "name": "Fire", "bone": "Fire", "attachment": "Fire" }
+],
+"skins": {
+	"default": {
+		"Body Only": {
+			"Body Only": { "x": 181.95, "y": -18.71, "rotation": 87.32, "width": 294, "height": 444 }
+		},
+		"Fire": {
+			"Fire": { "x": 85.21, "y": -9.86, "rotation": 178.74, "width": 188, "height": 161 }
+		},
+		"Head 1": {
+			"Head 1": { "x": 170.58, "y": -54.42, "rotation": -136.26, "width": 328, "height": 457 },
+			"Head 2": { "x": 170.68, "y": -45.07, "rotation": -134.64, "width": 328, "height": 457 },
+			"Head 3": { "x": 137.23, "y": -96.97, "rotation": -121.5, "width": 447, "height": 457 },
+			"Head 4": { "x": 168.67, "y": -47.17, "rotation": -134.64, "width": 308, "height": 457 }
+		},
+		"Wing 1": {
+			"Wing 1": { "x": 100.76, "y": -15.05, "rotation": -16.85, "width": 214, "height": 241 }
+		}
+	}
+},
+"animations": {
+	"Attack": {
+		"slots": {
+			"Fire": {
+				"color": [
+					{ "time": 0.7666, "color": "ffffffa8" },
+					{ "time": 0.8333, "color": "ffffff44" }
+				],
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 0.3, "name": "Fire" },
+					{ "time": 0.3333, "name": "Fire" },
+					{ "time": 0.8666, "name": null }
+				]
+			},
+			"Head 1": {
+				"attachment": [
+					{ "time": 0, "name": "Head 1" },
+					{ "time": 0.3333, "name": "Head 3" },
+					{ "time": 0.6666, "name": "Head 3" },
+					{ "time": 0.8666, "name": "Head 1" }
+				]
+			}
+		},
+		"bones": {
+			"Fire": {
+				"scale": [
+					{ "time": 0.43, "x": 1.01, "y": 1 },
+					{ "time": 0.5, "x": 1.403, "y": 1.403 },
+					{ "time": 0.6666, "x": 2.169, "y": 2.169 },
+					{ "time": 0.7132, "x": 2.47, "y": 2.478 },
+					{ "time": 0.7666, "x": 2.831, "y": 2.831 },
+					{ "time": 0.8333, "x": 2.84, "y": 2.84 },
+					{ "time": 0.8666, "x": 2.84, "y": 2.81 }
+				]
+			}
+		}
+	},
+	"Idle": {
+		"slots": {
+			"Fire": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"Head 1": {
+				"attachment": [
+					{ "time": 0, "name": "Head 1" },
+					{ "time": 1.3333, "name": "Head 2" },
+					{ "time": 2.0333, "name": "Head 1" },
+					{ "time": 4, "name": "Head 1" }
+				]
+			}
+		},
+		"bones": {
+			"root": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 1, "x": 0, "y": 26.99 },
+					{ "time": 2, "x": 0, "y": 53.98 },
+					{ "time": 3, "x": 0, "y": 29.99 },
+					{ "time": 4, "x": 0, "y": 0 }
+				]
+			},
+			"Wing": {
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 0.3333, "x": 0.75, "y": 1 },
+					{ "time": 0.6666, "x": 0.644, "y": 1 },
+					{ "time": 1, "x": 0.578, "y": 1 },
+					{ "time": 1.3333, "x": 0.679, "y": 1 },
+					{ "time": 1.6666, "x": 0.865, "y": 1 },
+					{ "time": 2, "x": 1, "y": 1 },
+					{ "time": 2.3333, "x": 0.75, "y": 1 },
+					{ "time": 2.6666, "x": 0.644, "y": 1 },
+					{ "time": 3, "x": 0.578, "y": 1 },
+					{ "time": 3.3333, "x": 0.679, "y": 1 },
+					{ "time": 3.6666, "x": 0.865, "y": 1 },
+					{ "time": 4, "x": 1, "y": 1 }
+				]
+			},
+			"Head": {
+				"rotate": [
+					{ "time": 0, "angle": 359.99 },
+					{ "time": 0.6666, "angle": 3.37 },
+					{ "time": 1.3333, "angle": -0.83 },
+					{ "time": 2.6666, "angle": 6.09 },
+					{ "time": 4, "angle": 359.99 }
+				]
+			}
+		}
+	},
+	"Move": {
+		"slots": {
+			"Fire": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"Head 1": {
+				"attachment": [
+					{ "time": 0, "name": "Head 4" }
+				]
+			}
+		},
+		"bones": {
+			"Head": {
+				"rotate": [
+					{ "time": 0, "angle": 359.99 },
+					{ "time": 0.3333, "angle": -4.5 },
+					{ "time": 0.6666, "angle": 359.99 }
+				]
+			},
+			"Wing": {
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 0.1666, "x": 0.668, "y": 1 },
+					{ "time": 0.3333, "x": 1, "y": 1 },
+					{ "time": 0.5, "x": 1.145, "y": 1 },
+					{ "time": 0.6666, "x": 1, "y": 1 }
+				]
+			},
+			"Body": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.3333, "x": -0.63, "y": 13.65 },
+					{ "time": 0.6666, "x": 0, "y": 0 }
+				]
+			}
+		}
+	}
+}
+}

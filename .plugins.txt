@@ -1,0 +1,10 @@
+- native audio
+https://www.npmjs.com/package/cordova-plugin-nativeaudio
+https://github.com/SidneyS/cordova-plugin-nativeaudio
+cordova plugin add https://github.com/SidneyS/cordova-plugin-nativeaudio.git
+
+
+- local notifications 
+https://www.npmjs.com/package/de.appplant.cordova.plugin.local-notification
+https://github.com/katzer/cordova-plugin-local-notifications
+cordova plugin add https://github.com/katzer/cordova-plugin-local-notifications

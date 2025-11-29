@@ -1,0 +1,41 @@
+
+skeleton.png
+size: 1024,512
+format: RGBA8888
+filter: Nearest,Nearest
+repeat: none
+Bling1
+  rotate: false
+  xy: 0, 0
+  size: 304, 79
+  orig: 304, 79
+  offset: 0, 0
+  index: -1
+Bling2
+  rotate: false
+  xy: 784, 242
+  size: 210, 186
+  orig: 210, 187
+  offset: 0, 0
+  index: -1
+Bling3
+  rotate: false
+  xy: 0, 79
+  size: 434, 112
+  orig: 435, 113
+  offset: 1, 0
+  index: -1
+Bling4
+  rotate: false
+  xy: 493, 306
+  size: 291, 122
+  orig: 291, 122
+  offset: 0, 0
+  index: -1
+Gold
+  rotate: false
+  xy: 0, 191
+  size: 493, 237
+  orig: 493, 237
+  offset: 0, 0
+  index: -1

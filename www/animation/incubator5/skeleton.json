@@ -1,0 +1,60 @@
+{
+"skeleton": { "hash": "kFoOdWf9W4mYpTzR6xIIoxwwOGw", "spine": "3.4.01", "width": 413.93, "height": 413.93, "images": "./Incubator Lv.5/" },
+"bones": [
+	{ "name": "root" },
+	{
+		"name": "bone",
+		"parent": "root",
+		"length": 158.08,
+		"rotation": -91.74,
+		"x": 1.88,
+		"y": 111.64,
+		"scaleX": 0.988,
+		"scaleY": 0.988
+	},
+	{ "name": "bone2", "parent": "root", "length": 231.83, "rotation": 90, "x": 0.55, "y": 171.17, "scaleX": 0.145, "scaleY": 0.151 }
+],
+"slots": [
+	{ "name": "Incubator Lv.1/Frame", "bone": "root", "attachment": "Frame" },
+	{ "name": "Incubator Lv.1/Disc", "bone": "root", "attachment": "Disc" },
+	{ "name": "Aura Full", "bone": "bone2", "attachment": "Aura Full" },
+	{ "name": "Incubator Lv.1/Body", "bone": "bone", "attachment": "Body Only" }
+],
+"skins": {
+	"default": {
+		"Aura Full": {
+			"Aura Full": { "x": 4.73, "y": 9.94, "scaleX": 7.051, "scaleY": 7.051, "width": 243, "height": 243 }
+		},
+		"Incubator Lv.1/Body": {
+			"Body Only": { "x": -45.7, "y": -0.73, "rotation": 91.74, "width": 133, "height": 235 }
+		},
+		"Incubator Lv.1/Disc": {
+			"Disc": { "x": 1.91, "y": 23.5, "width": 206, "height": 42 }
+		},
+		"Incubator Lv.1/Frame": {
+			"Frame": { "x": 2.86, "y": 143, "rotation": 0.69, "width": 409, "height": 409 }
+		}
+	}
+},
+"animations": {
+	"animation": {
+		"bones": {
+			"bone": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": -0.76 },
+					{ "time": 8, "x": 0, "y": 4.57 },
+					{ "time": 16.7333, "x": 0, "y": -0.74 }
+				]
+			},
+			"bone2": {
+				"rotate": [
+					{ "time": 0, "angle": -90 },
+					{ "time": 5.8, "angle": 30 },
+					{ "time": 10.7, "angle": 150 },
+					{ "time": 16.7, "angle": 270 }
+				]
+			}
+		}
+	}
+}
+}

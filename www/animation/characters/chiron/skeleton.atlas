@@ -1,0 +1,146 @@
+
+skeleton.png
+size: 2048,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Eyes1
+  rotate: false
+  xy: 1326, 244
+  size: 15, 26
+  orig: 15, 26
+  offset: 0, 0
+  index: -1
+Eyes2
+  rotate: false
+  xy: 454, 97
+  size: 27, 15
+  orig: 27, 15
+  offset: 0, 0
+  index: -1
+FrontBody1
+  rotate: true
+  xy: 2, 114
+  size: 396, 569
+  orig: 396, 569
+  offset: 0, 0
+  index: -1
+FrontBody2
+  rotate: true
+  xy: 573, 77
+  size: 433, 443
+  orig: 433, 443
+  offset: 0, 0
+  index: -1
+FrontLeft1
+  rotate: true
+  xy: 1475, 392
+  size: 118, 257
+  orig: 118, 257
+  offset: 0, 0
+  index: -1
+FrontLeft3
+  rotate: false
+  xy: 1326, 272
+  size: 147, 238
+  orig: 147, 238
+  offset: 0, 0
+  index: -1
+FrontRight1
+  rotate: false
+  xy: 1254, 23
+  size: 122, 219
+  orig: 122, 219
+  offset: 0, 0
+  index: -1
+FrontRight2
+  rotate: true
+  xy: 1018, 81
+  size: 161, 234
+  orig: 161, 234
+  offset: 0, 0
+  index: -1
+FrontRight4
+  rotate: true
+  xy: 232, 6
+  size: 106, 220
+  orig: 106, 220
+  offset: 0, 0
+  index: -1
+RearBody
+  rotate: false
+  xy: 1018, 244
+  size: 306, 266
+  orig: 306, 266
+  offset: 0, 0
+  index: -1
+RearLeft1
+  rotate: true
+  xy: 1475, 271
+  size: 119, 231
+  orig: 119, 231
+  offset: 0, 0
+  index: -1
+RearLeft3
+  rotate: true
+  xy: 2, 2
+  size: 110, 228
+  orig: 110, 228
+  offset: 0, 0
+  index: -1
+RearLeft4
+  rotate: false
+  xy: 1378, 49
+  size: 136, 220
+  orig: 136, 220
+  offset: 0, 0
+  index: -1
+RearRight1
+  rotate: true
+  xy: 1734, 391
+  size: 119, 230
+  orig: 119, 230
+  offset: 0, 0
+  index: -1
+RearRight3
+  rotate: false
+  xy: 1782, 81
+  size: 134, 181
+  orig: 134, 181
+  offset: 0, 0
+  index: -1
+RearRight4
+  rotate: false
+  xy: 1516, 58
+  size: 121, 211
+  orig: 121, 211
+  offset: 0, 0
+  index: -1
+Tail1
+  rotate: false
+  xy: 1639, 74
+  size: 141, 188
+  orig: 141, 188
+  offset: 0, 0
+  index: -1
+Tail2
+  rotate: false
+  xy: 1708, 264
+  size: 225, 125
+  orig: 225, 125
+  offset: 0, 0
+  index: -1
+Tounge1
+  rotate: true
+  xy: 1966, 365
+  size: 145, 68
+  orig: 146, 68
+  offset: 0, 0
+  index: -1
+Tounge2
+  rotate: true
+  xy: 1918, 117
+  size: 145, 68
+  orig: 146, 68
+  offset: 0, 0
+  index: -1

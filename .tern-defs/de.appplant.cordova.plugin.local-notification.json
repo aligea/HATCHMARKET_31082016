@@ -1,0 +1,77 @@
+{
+    "!name": "de.appplant.cordova.plugin.local-notification",
+    "!define": {
+        "!modules": {
+            "LocalNotification": {
+                "getDefaults": "fn()",
+                "setDefaults": "fn(defaults: ?)",
+                "schedule": "fn(notifications: ?, callback: ?, scope: ?, args: ?)",
+                "update": "fn(notifications: ?, callback: ?, scope: ?, args: ?)",
+                "clear": "fn(ids: ?, callback: ?, scope: ?)",
+                "clearAll": "fn(callback: ?, scope: ?)",
+                "cancel": "fn(ids: ?, callback: ?, scope: ?)",
+                "cancelAll": "fn(callback: ?, scope: ?)",
+                "isPresent": "fn(id: ?, callback: ?, scope: ?)",
+                "isScheduled": "fn(id: ?, callback: ?, scope: ?)",
+                "isTriggered": "fn(id: ?, callback: ?, scope: ?)",
+                "getAllIds": "fn(callback: ?, scope: ?)",
+                "getIds": "fn()",
+                "getScheduledIds": "fn(callback: ?, scope: ?)",
+                "getTriggeredIds": "fn(callback: ?, scope: ?)",
+                "get": "fn()",
+                "getAll": "fn(callback: ?, scope: ?)",
+                "getScheduled": "fn()",
+                "getAllScheduled": "fn(callback: ?, scope: ?)",
+                "getTriggered": "fn()",
+                "getAllTriggered": "fn(callback: ?, scope: ?)",
+                "hasPermission": "fn(callback: ?, scope: ?)",
+                "registerPermission": "fn(callback: ?, scope: ?)",
+                "add": "fn()",
+                "promptForPermission": "fn()",
+                "on": "fn(event: ?, callback: ?, scope: ?)",
+                "un": "fn(event: ?, callback: ?)",
+                "Core": {
+                    "getDefaults": "fn() -> !this._defaults",
+                    "setDefaults": "fn(newDefaults: ?)",
+                    "schedule": "fn(msgs: ?, callback: ?, scope: ?, args: ?)",
+                    "update": "fn(msgs: ?, callback: ?, scope: ?, args: ?)",
+                    "clear": "fn(ids: [!modules.LocalNotification.Core.clear.!0], callback: ?, scope: ?)",
+                    "clearAll": "fn(callback: ?, scope: ?)",
+                    "cancel": "fn(ids: [!modules.LocalNotification.Core.cancel.!0], callback: ?, scope: ?)",
+                    "cancelAll": "fn(callback: ?, scope: ?)",
+                    "isPresent": "fn(id: ?, callback: ?, scope: ?)",
+                    "isScheduled": "fn(id: ?, callback: ?, scope: ?)",
+                    "isTriggered": "fn(id: ?, callback: ?, scope: ?)",
+                    "getAllIds": "fn(callback: ?, scope: ?)",
+                    "getIds": "fn()",
+                    "getScheduledIds": "fn(callback: ?, scope: ?)",
+                    "getTriggeredIds": "fn(callback: ?, scope: ?)",
+                    "get": "fn()",
+                    "getAll": "fn(callback: ?, scope: ?)",
+                    "getScheduled": "fn()",
+                    "getAllScheduled": "fn(callback: ?, scope: ?)",
+                    "getTriggered": "fn()",
+                    "getAllTriggered": "fn(callback: ?, scope: ?)",
+                    "hasPermission": "fn(callback: fn(granted: bool), scope: !modules.LocalNotification.Core)",
+                    "registerPermission": "fn(callback: fn(granted: bool), scope: !modules.LocalNotification.Core)",
+                    "_registered": "bool",
+                    "on": "fn(event: ?, callback: ?, scope: ?)",
+                    "un": "fn(event: ?, callback: ?)"
+                }
+            }
+        },
+        "!modules.LocalNotification.Core.schedule.!0": "[?]",
+        "!modules.LocalNotification.Core.update.!0": "[?]",
+        "!modules.LocalNotification.Core.clear.!0": "[!modules.LocalNotification.Core.clear.!0]",
+        "!modules.LocalNotification.Core.cancel.!0": "[!modules.LocalNotification.Core.cancel.!0]",
+        "!modules.LocalNotification.Core.hasPermission.!0": "fn(granted: bool)"
+    },
+    "!plugin-version": "0.8.4",
+    "cordova": {
+        "plugins": {
+            "notification": {
+                "local": "!modules.LocalNotification"
+            }
+        }
+    }
+}

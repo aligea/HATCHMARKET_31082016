@@ -1,0 +1,104 @@
+
+skeleton.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Body
+  rotate: false
+  xy: 2, 1208
+  size: 502, 766
+  orig: 502, 766
+  offset: 0, 0
+  index: -1
+Head1
+  rotate: false
+  xy: 2, 2
+  size: 414, 563
+  orig: 414, 563
+  offset: 0, 0
+  index: -1
+Head2
+  rotate: false
+  xy: 923, 1411
+  size: 414, 563
+  orig: 414, 563
+  offset: 0, 0
+  index: -1
+Head3
+  rotate: false
+  xy: 1339, 1411
+  size: 414, 563
+  orig: 414, 563
+  offset: 0, 0
+  index: -1
+Head4
+  rotate: false
+  xy: 2, 567
+  size: 471, 639
+  orig: 471, 639
+  offset: 0, 0
+  index: -1
+LeftFoot
+  rotate: true
+  xy: 506, 1139
+  size: 233, 391
+  orig: 233, 391
+  offset: 0, 0
+  index: -1
+LeftHand
+  rotate: false
+  xy: 788, 729
+  size: 192, 199
+  orig: 192, 199
+  offset: 0, 0
+  index: -1
+RightFoot
+  rotate: false
+  xy: 475, 770
+  size: 311, 367
+  orig: 311, 367
+  offset: 0, 0
+  index: -1
+RightHand
+  rotate: true
+  xy: 788, 930
+  size: 207, 128
+  orig: 207, 128
+  offset: 0, 0
+  index: -1
+Spine1
+  rotate: false
+  xy: 418, 28
+  size: 353, 537
+  orig: 353, 537
+  offset: 0, 0
+  index: -1
+Spine1_1
+  rotate: false
+  xy: 506, 1374
+  size: 415, 600
+  orig: 423, 608
+  offset: 3, 3
+  index: -1
+Spine2
+  rotate: false
+  xy: 1755, 1316
+  size: 180, 154
+  orig: 180, 154
+  offset: 0, 0
+  index: -1
+Spine2_1
+  rotate: false
+  xy: 475, 584
+  size: 211, 184
+  orig: 212, 184
+  offset: 1, 0
+  index: -1
+Tail
+  rotate: false
+  xy: 1755, 1472
+  size: 249, 502
+  orig: 249, 502
+  offset: 0, 0
+  index: -1

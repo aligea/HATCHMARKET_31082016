@@ -1,0 +1,64 @@
+﻿<style>
+    .popup-body {
+        background: rgba(255, 255, 255, 0.5);
+        border-bottom-left-radius: 1em;
+        border-bottom-right-radius: 1em;
+        font-size: 10px;
+        padding: 5px;
+    }
+
+    #expandIsland {
+        width: 30vw;
+        display: inline-block;
+        padding: 1px 5px;
+        background: #FEBB2F;
+        border-radius: 15px;
+        color: #fff;
+    }
+
+        #expandIsland.activated, #cancelExpandIsland.activated {
+            transform: scale(0.9);
+        }
+
+    #cancelExpandIsland {
+        width: 30vw;
+        display: inline-block;
+        padding: 5px;
+        color: #FEBB2F;
+    }
+
+    .popup-body .col {
+        padding: 1px;
+        border: 1px solid #FEBB2F;
+        display: inline-block;
+        margin: 1px 2px;
+        border-radius: 10px;
+    }
+
+    .rounded-outline {
+        border: 1px solid #FEBB2F;
+        display: inline-block;
+        padding: 1px 5px;
+        border-radius: 15px;
+        width: 35vw;
+        height: 4vh;
+        margin: -9px 0 0;
+    }
+
+
+</style>
+<form id="datagold">
+    <div style="position:relative; margin-top:10px;" align="center">
+        <div>PHONE NUMBER</div>
+        <input type="text" id="phonenumber" style="text-transform: uppercase;text-align:center; border: 1px solid #FEBB2F; width: 50vw; height: 4vh; border-radius: 15px;" required />
+    </div>
+    <div style="position:relative; margin-top:10px;" align="center">
+        <div>RE-ENTER PHONE NUMBER</div>
+        <input type="text" id="re-phonenumber" style="text-transform: uppercase;text-align:center; border: 1px solid #FEBB2F; width: 50vw; height: 4vh; border-radius: 15px;" />
+    </div>
+   
+    <div class="" style="margin-top:20px;">
+        <span id="cancelExpandIsland" ng-click="myPopupUser.close()">reset</span>
+        <span id="expandIsland" ng-clik="showPopupData()">NEXT</span>
+    </div>
+</form>

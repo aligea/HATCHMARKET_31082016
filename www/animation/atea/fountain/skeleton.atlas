@@ -1,0 +1,83 @@
+
+skeleton.png
+size: 512,512
+format: RGBA8888
+filter: Nearest,Nearest
+repeat: none
+Air
+  rotate: false
+  xy: 260, 183
+  size: 124, 130
+  orig: 124, 130
+  offset: 0, 0
+  index: -1
+GerakanAir
+  rotate: false
+  xy: 384, 219
+  size: 68, 60
+  orig: 68, 60
+  offset: 0, 0
+  index: -1
+Gunung1
+  rotate: false
+  xy: 305, 313
+  size: 204, 197
+  orig: 204, 197
+  offset: 0, 0
+  index: -1
+Gunung2
+  rotate: false
+  xy: 0, 125
+  size: 260, 197
+  orig: 260, 197
+  offset: 0, 0
+  index: -1
+KepulanAir
+  rotate: false
+  xy: 384, 279
+  size: 108, 34
+  orig: 108, 34
+  offset: 0, 0
+  index: -1
+KepulanAir1
+  rotate: false
+  xy: 114, 21
+  size: 108, 34
+  orig: 108, 34
+  offset: 0, 0
+  index: -1
+KepulanAir2
+  rotate: false
+  xy: 260, 149
+  size: 111, 34
+  orig: 111, 34
+  offset: 0, 0
+  index: -1
+KepulanAir3
+  rotate: false
+  xy: 0, 21
+  size: 114, 34
+  orig: 114, 34
+  offset: 0, 0
+  index: -1
+KepulanAir4
+  rotate: false
+  xy: 0, 0
+  size: 103, 21
+  orig: 103, 21
+  offset: 0, 0
+  index: -1
+Kolam
+  rotate: false
+  xy: 0, 55
+  size: 371, 70
+  orig: 371, 70
+  offset: 0, 0
+  index: -1
+Rainbow
+  rotate: false
+  xy: 0, 322
+  size: 305, 188
+  orig: 305, 188
+  offset: 0, 0
+  index: -1

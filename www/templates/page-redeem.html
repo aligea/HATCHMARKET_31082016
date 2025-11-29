@@ -1,0 +1,273 @@
+<style>
+    .pageRedeemNav {
+        margin: 1.82vh 0;
+        padding: 0;
+        /*width: 90vw;*/
+}
+
+    .redeemBorderImage {
+        -webkit-box-sizing: content-box;
+        -moz-box-sizing: content-box;
+        box-sizing: content-box;
+        width: 50px;
+        height: 90px;
+        border: 0 solid #F7B81F;
+        -webkit-border-radius: 10px;
+        border-radius: 10px;
+        -o-text-overflow: ellipsis;
+        text-overflow: ellipsis;
+}
+
+    .rounded-outline {
+        border: 1px solid #FEBB2F;
+        display: inline;
+        padding: 1px 5px;
+        border-radius: 15px;
+        width: 90vw;
+        height: 4vh;
+        /*margin: -9px 0 0 0;*/
+        background: #FEBB2F;
+        position: center;
+        overflow: hidden;
+    }
+
+    .rounded-outline-item {
+        border: 0.6px solid #FFF;
+        display: inline-block;
+        padding: 1px 5px;
+        border-radius: 15px;
+        width: 20vw;
+        height: auto;
+        color: #c8780a;
+        margin-top: 5px;
+    }
+
+    .rounded-outlineCoin {
+        /*margin-top: 5px;*/
+        border: 1px solid #FFF;
+        display: inline-block;
+        /*padding: 1px 5px;*/
+        border-radius: 15px;
+        width: 20vw;
+        /*height: auto;*/
+        background: url('asset/img/icons/Coin.png') no-repeat;
+        background-position: 90% 38%;
+        background-size: 11px 11px;
+        color: #a56232;
+        /*margin: -9px 0 0 0;*/
+    }
+
+        .rounded-outlineGold {
+        margin-top: 5px;
+        border: 1px solid #FFF;
+        display: inline-block;
+        /*padding: 1px 5px;*/
+        border-radius: 15px;
+        width: 20vw;
+        /*height: auto;*/
+        background: url('asset/img/icons/Coin.png') no-repeat;
+        background-position: 90% 38%;
+        background-size: 11px 11px;
+        color: #a56232;
+        /*margin: -9px 0 0 0;*/
+    }
+
+    .redeemImage img {
+        display: block;
+        width: 8vw;
+        margin: auto;
+}
+    .redeemImageMerchan img {
+        display: block;
+        width: 5vw;
+        margin: auto;
+    }
+
+    .redeemImagePulsa img {
+        display: block;
+        width: 15vw;
+        margin: auto;
+    }
+
+    .donation {
+        border: 1px solid #fafce3;
+        display: inline-block;
+        /*padding: 1px 5px;*/
+        border-radius: 8px;
+        width: 58vw;
+        height: 20vh;
+        background: #fafce3;
+        color: #a56232;
+        -webkit-box-shadow: 1px 4px 43px -8px rgba(0,0,0,0.78);
+        -moz-box-shadow: 1px 4px 43px -8px rgba(0,0,0,0.78);
+        box-shadow: 1px 4px 43px -8px rgba(0,0,0,0.78);
+
+    }
+
+    .donation img {
+        display: inline-block;
+        width: 27vw;
+        height: 8vh;
+        margin: auto;
+    }
+
+/* == PAGE REDEEM*/
+.pageRedeemNavWrapper {
+    margin: 1.82vh 0;
+    padding: 0;
+}
+
+ul.pageRedeem {
+    font-size: 11px;
+    width: 90vw;
+    height: 4vh;
+    color: #fff;
+    background-color: #F7B81F;
+    border-radius: 15px;
+}
+
+ul.pageRedeem li {
+    float: left;
+    display: inline-block;
+    border-right: none;
+}
+
+ul.pageRedeem li a {
+    display: inline-block;
+    text-decoration: none;
+    transition: 0.3s;
+    font-size: 11px;
+    text-align: left;
+    margin: auto;
+    color: #fff;
+    padding-left: 6px;
+    padding-top: 0.35vh;
+    line-height: 2;
+}
+
+ul.pageRedeem li.active a {
+    font-size: 9px;
+    width: 18vw;
+    height: 4vh;
+    color: #fff;
+    background-color: #F7B81F;
+    border-radius: 15px;
+}
+
+ul.pageRedeem li:last-child {
+    border-right: none;
+}
+#pageRedeem li a {
+    width: 18vw;
+    height: 3.35vh;
+}
+
+</style>
+
+<div ng-controller="RedeemCtrl">
+    <section class="titleWrapper">Redeem</section>
+    <!--<ion-scroll scroll="x">
+    
+    <button type="button" ng-click="test1()">Test Server 1</button>
+    <button type="button" ng-click="test2()">Test Server 2</button>
+
+    </ion-scroll>-->
+
+
+
+<div class="pageRedeemNavWrapper" align="center">
+    <ul class="pageRedeem" id="redeemGoldHeader">
+        <li class="pageRedeem"><a class="" style="text-align: left; font-size: 12px; padding-left: 3vw;">FINE GOLD</a></li>
+    </ul>
+</div>
+<div id="redeemGold">
+    <table style="width:99%" border="0" cellpadding="0" cellspacing="0" align="center">
+        <tr class="row" id="row_1">
+            <td width="33%" align="center">
+                <div class="redeemImage clickable" ng-click="showConfirm(1)">
+                    <img ng-src="asset/img/redeem/gold.1.png" />
+                    <div class="rounded-outlineGold" style="font-size: 10px;">6.500</div>
+                </div>
+            </td>
+            <td width="33%" align="center">
+                <div class="redeemImage clickable" ng-click="showConfirm(2)">
+                    <img ng-src="asset/img/redeem/gold.2.png" />
+                    <div class="rounded-outlineGold" style="font-size: 10px;">12.800</div>
+                </div>
+            </td>
+            <td width="33%" align="center">
+                <div class="redeemImage clickable" ng-click="showConfirm(3)">
+                   <img ng-src="asset/img/redeem/gold.5.png" />
+                   <div class="rounded-outlineGold" style="font-size: 10px;">31.000</div>
+                </div>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="pageRedeemNavWrapper" align="center">
+    <ul class="pageRedeem" id="redeemGoldHeader">
+        <li class="pageRedeem"><a class="" style="text-align: left; font-size: 12px; padding-left: 3vw;">PHONE BALANCE</a></li>
+    </ul>
+</div>
+<div id="redeemPulsa">
+    <table style="width:99%" border="0" cellpadding="0" cellspacing="0" align="center">
+        <tr class="row" id="row_1">
+            <td width="33%" align="center">
+                <div class="redeemImagePulsa clickable" ng-click="showPulsa(1)">
+                    <img ng-src="asset/img/redeem/pulsa.png" />
+                    <div style="font-size: 11px; margin-top: 5px;">IDR 20.000</div>
+                    <div class="rounded-outlineCoin" style="font-size: 10px;">300</div>
+                </div>
+            </td>
+            <td width="33%" align="center">
+                <div class="redeemImagePulsa clickable" ng-click="showPulsa(2)">
+                    <img ng-src="asset/img/redeem/pulsa.png" />
+                    <div style="font-size: 11px; margin-top: 5px;">IDR 50.000</div>
+                    <div class="rounded-outlineCoin" style="font-size: 10px;">600</div>
+                </div>
+            </td>
+            <td width="33%" align="center">
+                <div class="redeemImagePulsa clickable" ng-click="showPulsa(3)">
+                    <img ng-src="asset/img/redeem/pulsa.png" />
+                    <div style="font-size: 11px; margin-top: 5px;">IDR 100.000</div>
+                    <div class="rounded-outlineCoin" style="font-size: 10px;">1.100</div>
+                </div>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="pageRedeemNavWrapper" align="center">
+    <ul class="pageRedeem" id="redeemGoldHeader">
+        <li class="pageRedeem"><a class="" style="text-align: left; font-size: 12px; padding-left: 3vw;">MERCHANDISE</a></li>
+    </ul>
+</div>
+<div id="redeemMerchandise">
+    <table style="width:100%" border="0" cellpadding="0" cellspacing="0" align="center">
+        <tr class="row" id="row_1">
+            <td width="65%" align="right">
+                <div class="donation clickable" ng-click="" style="line-height: 1; text-align: justify; padding: 6px;"><img style="align-self: center" ng-src="asset/img/redeem/Donasi.png" /><img ng-src="asset/img/redeem/10K.png" />
+                    Hatch market is committed to end hunger and food insecurity. We are also dedicated to help children in need to live a better life. For every redemption that you do, IDR 10,000 will automatically be donated to underprivileged and impoverished citizen. Let's join us in our attempt to give them a better life for a brighter future!
+                </div>
+            </td>
+            <td width="35%" align="center">
+                <div class="redeemImageMerchan clickable" ng-click="">
+                    <img ng-src="asset/img/redeem/gold.2.png" />
+                    <div class="rounded-outlineGold" style="font-size: 10px;">700</div>
+                </div>
+            </td>
+        </tr>
+        <tr class="row" id="row_2">
+            <td width="65%" align="center"></td>
+            <td width="35%" align="center">
+                <div class="redeemImageMerchan clickable" ng-click="">
+                    <img style="margin-top: -10vh;" ng-src="asset/img/redeem/gold.2.png" />
+                    <div class="rounded-outlineGold" style="font-size: 10px;">700</div>
+                </div>
+            </td>
+        </tr>
+    </table>
+</div>
+
+</div>

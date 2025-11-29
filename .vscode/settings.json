@@ -1,0 +1,22 @@
+// Place your settings in this file to overwrite default and user settings.
+{
+  "standard.enable": false,
+
+  "beautify.CSSfiles": ["css", "scss"],
+  "beautify.JSfiles": ["js", "json", "jsbeautifyrc", "jshintrc"],
+  "beautify.HTMLfiles": ["htm", "html"],
+  "beautify.onSave": true,
+
+  "indent_size": 4,
+  "indent_char": " ",
+  "css": {
+    "indent_size": 2
+  },
+  "beautify.onSaveIgnore": [
+    //don't beautify any file in any 'minified' directory, at any depth:
+    "**/minified/**",
+    //don't minify any file that contains '.min.', '_min.', '-min.' in the filename (This is the default ignore setting):
+    "**/*+(.|_|-)min.*"
+  ]
+
+}

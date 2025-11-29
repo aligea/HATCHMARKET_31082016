@@ -1,0 +1,153 @@
+
+skeleton.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+BG
+  rotate: false
+  xy: 2, 126
+  size: 1081, 1920
+  orig: 1081, 1920
+  offset: 0, 0
+  index: -1
+Cloud1
+  rotate: false
+  xy: 1145, 1143
+  size: 316, 124
+  orig: 316, 124
+  offset: 0, 0
+  index: -1
+Cloud2
+  rotate: false
+  xy: 2, 31
+  size: 575, 93
+  orig: 575, 93
+  offset: 0, 0
+  index: -1
+Lava1
+  rotate: false
+  xy: 579, 66
+  size: 461, 58
+  orig: 461, 58
+  offset: 0, 0
+  index: -1
+Lava2
+  rotate: true
+  xy: 1085, 806
+  size: 461, 58
+  orig: 461, 58
+  offset: 0, 0
+  index: -1
+Lava3
+  rotate: false
+  xy: 1527, 1425
+  size: 461, 58
+  orig: 461, 58
+  offset: 0, 0
+  index: -1
+Lava4
+  rotate: true
+  xy: 1085, 343
+  size: 461, 58
+  orig: 461, 58
+  offset: 0, 0
+  index: -1
+LavaBubble
+  rotate: false
+  xy: 2, 8
+  size: 19, 21
+  orig: 19, 21
+  offset: 0, 0
+  index: -1
+LavaPop
+  rotate: false
+  xy: 1042, 110
+  size: 19, 14
+  orig: 19, 14
+  offset: 0, 0
+  index: -1
+Lightning
+  rotate: false
+  xy: 1085, 1706
+  size: 907, 340
+  orig: 908, 343
+  offset: 1, 1
+  index: -1
+MeteorFlame0
+  rotate: true
+  xy: 1463, 1194
+  size: 73, 59
+  orig: 73, 59
+  offset: 0, 0
+  index: -1
+MeteorFlame1
+  rotate: false
+  xy: 1145, 875
+  size: 108, 78
+  orig: 108, 78
+  offset: 0, 0
+  index: -1
+MeteorFlame2
+  rotate: false
+  xy: 1694, 1347
+  size: 96, 76
+  orig: 96, 76
+  offset: 0, 0
+  index: -1
+MeteorFlame3
+  rotate: false
+  xy: 1336, 1067
+  size: 104, 74
+  orig: 104, 74
+  offset: 0, 0
+  index: -1
+MeteorStone
+  rotate: false
+  xy: 1994, 2002
+  size: 47, 44
+  orig: 47, 44
+  offset: 0, 0
+  index: -1
+MeteorTail1
+  rotate: false
+  xy: 2, 2
+  size: 5, 4
+  orig: 5, 4
+  offset: 0, 0
+  index: -1
+MeteorTail2
+  rotate: false
+  xy: 579, 49
+  size: 20, 15
+  orig: 20, 15
+  offset: 0, 0
+  index: -1
+Smoke1
+  rotate: false
+  xy: 1145, 955
+  size: 189, 186
+  orig: 286, 234
+  offset: 49, 0
+  index: -1
+Smoke2
+  rotate: false
+  xy: 1527, 1270
+  size: 165, 153
+  orig: 254, 208
+  offset: 45, 0
+  index: -1
+VolcanoBack
+  rotate: false
+  xy: 1085, 1269
+  size: 440, 214
+  orig: 440, 214
+  offset: 0, 0
+  index: -1
+VolcanoFront
+  rotate: false
+  xy: 1085, 1485
+  size: 904, 219
+  orig: 904, 219
+  offset: 0, 0
+  index: -1

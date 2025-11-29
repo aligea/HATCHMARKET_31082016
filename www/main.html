@@ -1,0 +1,106 @@
+﻿<!DOCTYPE html>
+<html>
+<!-- * Please see the included README.md file for license terms and conditions. -->
+
+<head>
+  <title>Hatch Market</title>
+  <meta http-equiv="Content-type" content="text/html; charset=utf-8">
+  <!-- see http: //webdesign.tutsplus.com/tutorials/htmlcss-tutorials/quick-tip-dont-forget-the-viewport-meta-tag -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+  <style>
+    /* following two viewport lines are equivalent to the meta viewport statement above, needed for Windows */
+    /* see http://www.quirksmode.org/blog/archives/2014/05/html5_dev_conf.html and http://dev.w3.org/csswg/css-device-adapt/ */
+    
+    @-ms-viewport {
+      width: 100vw;
+      zoom: 100%;
+    }
+    
+    @viewport {
+      width: 100vw;
+      zoom: 100%;
+    }
+    
+    @-ms-viewport {
+      user-zoom: fixed;
+    }
+    
+    @viewport {
+      user-zoom: fixed;
+    }
+  </style>
+  <script src="cordova.js"></script>
+  <!-- phantom library,
+needed for Cordova api calls,
+added during build -->
+  <!--<script src="xdk/init-dev.js"></script>-->
+  <!-- normalizes device and document ready events,
+see README for details -->
+  <link href="lib/ionic/css/ionic.css" rel="stylesheet">
+  <link href="asset/css/animate.css" rel="stylesheet">
+  <link href="asset/fonts/Moon-Bold/styles.css" rel="stylesheet">
+  <link href="asset/css/style.css" rel="stylesheet">
+  <!--<link href="lib/bootstrap-3.3.7-dist/css/bootstrap.css" rel="stylesheet" />-->
+    <script type="application/javascript" src="asset/js/fastclick.js"></script>
+    <script>
+        window.GameApp = window.GameApp || {};
+        //window.console = false;
+        
+    </script>
+
+</head>
+
+<body ng-app="gamesapp" data-tap-disable="true" >
+  <section id="startup-loader" data-tap-disable="true"></section>
+  <!--<ion-nav-view data-tap-disable="true"></ion-nav-view>-->
+  <section ng-include="'templates/page-main.html'" ng-controller="MainCtrl" data-tap-disabled="true"></section>
+
+  <div class="loading-container active backdrop" id="gmLoader" data-tap-disable="true">
+    
+    <div class="loading">
+      <!--<img ng-src="asset/img/hourglass.svg" />-->
+    </div>
+  </div>
+
+  <div class="loading-container active" id="enviLoader" style="background:rgba(0,0,0,0.1)" data-tap-disable="true">
+    <div class="loading" data-tap-disabled="true">
+      
+    </div>
+  </div>
+
+  <!-- ionic/angularjs js -->
+  <script src="lib/Swiper-master/dist/js/swiper.js"></script>
+  <link rel="stylesheet" type="text/css" href="lib/Swiper-master/dist/css/swiper.min.css" />
+  <script src="lib/ionic/js/ionic.bundle.min.js"></script>
+  <script src="lib/ngCordova/dist/ng-cordova.min.js"></script>
+  <script src="asset/js/jquery.min.js"></script>
+  <!--<script src="asset/js/interact.min.js"></script> <script src="lib/ngDraggable/ngDraggable.js"></script>-->
+  <!--<script src="lib/angular-dragula/dist/angular-dragula.min.js"></script> <link href="lib/angular-dragula/dist/dragula.css" rel="stylesheet">-->
+  <!--<script src="lib/dragula.js/dist/dragula.min.js"></script> <link rel="stylesheet" href="lib/dragula.js/dist/dragula.css" />-->
+  <script src="lib/kjua/dist/kjua.min.js"></script>
+
+
+  <!--<script src="lib/phaser/phaser.min.js"></script>-->
+  <!--<script src="lib/spine-js/spine.js"></script> <script src="lib/spine-js/spine-canvas.js"></script>-->
+  <script src="lib/pixi.js-dev/bin/pixi.js"></script>
+  <script src="lib/pixi-spine-master/bin/pixi-spine.js"></script>
+  <!--<script src="lib/pixi-dragonbones-master/bin/pixi-dragonbones.min.js"></script> <script src="lib/pixi-spine-master/bin/pixi-spine.min.js"></script> <script src="lib/dragonbones/dragonBones.js"></script> <script src="lib/dragonbones/dragonBonesPixi.js"></script>-->
+  <!--<script src="lib/DragonBonesJS-master/build/dragonbones-pixi.min.js"></script> <script src="lib/DragonBonesJS-master/demo/utils.js"></script>-->
+  <script src="lib/image-map-resizer-master/js/imageMapResizer.js"></script>
+  <!--<script src="lib/bootstrap/js/bootstrap.js"></script>
+  <script src="lib/bootstrap/js/bootstrap.min.js"></script>-->
+
+  
+
+  <!-- your app's js -->
+  <script src="script/md5.js"></script>
+  <script src="script/app.js"></script>
+  <script src="script/controller.js"></script>
+  <script src="script/island-controller.js"></script>
+  <script src="script/egg-controller.js"></script>
+  <script src="script/services.js"></script>
+  <script src="script/game.js"></script>
+  <script src="script/sounds.js"></script>
+</body>
+
+</html>

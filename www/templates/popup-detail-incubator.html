@@ -1,0 +1,153 @@
+<style>
+    .popup-body {
+        background: rgba(255, 255, 255, 0.5);
+        border-bottom-left-radius: 1em;
+        border-bottom-right-radius: 1em;
+        font-size: 9px;
+        padding: 5px;
+    }
+
+    #expandIsland {
+        text-align: center;
+        display: inline-block;
+        padding: 1px 5px;
+        background: #FEBB2F;
+        border-radius: 15px;
+        border: 1px solid #FEBB2F;
+        color: #fff;
+        /*line-height: 10px;*/
+        width: 30vw;
+        height: 4vh;
+    }
+
+        #expandIsland.activated, #cancelExpandIsland.activated {
+            transform: scale(0.9);
+        }
+
+    #cancelExpandIsland {
+        display: inline-block;
+        padding: 5px;
+        color: #FEBB2F;
+    }
+
+    .expandIsland {
+        margin-top: -10px;
+        text-align: center;
+        display: inline-block;
+        padding: 1px 5px;
+        background: #FEBB2F;
+        border-radius: 15px;
+        border: 1px solid #FEBB2F;
+        color: #fff;
+        /*line-height: 15px;*/
+        width: 30vw;
+        height: 4vh;
+    }
+
+    .col .icon-coin {
+        width: 10px;
+        height: 10px;
+        text-align: center;
+        background: url('asset/img/icons/Coin.png') no-repeat top left;
+        background-size: cover;
+        display: inline-block;
+    }
+
+    .icon-diamond {
+        width: 10px;
+        height: 10px;
+        text-align: center;
+        background: url('asset/img/icons/Diamond.png') no-repeat top left;
+        background-size: cover;
+        display: inline-block;
+    }
+
+    .popup-body .col {
+        padding: 1px;
+        border: 1px solid #FEBB2F;
+        display: inline-block;
+        margin: 1px 2px;
+        border-radius: 15px;
+        /*line-height: 10px;*/
+    }
+
+    .rounded-outline {
+        margin-top: -4px;
+        border: 1px solid #FEBB2F;
+        display: inline-block;
+        padding: 1px 5px;
+        border-radius: 15px;
+        width: 30vw;
+        height: 4vh;
+        /*margin: -9px 0 0 0;*/
+    }
+
+    .rounded-outlineChar {
+        margin-top: -4px;
+        border: 1px solid #FEBB2F;
+        display: inline-block;
+        padding: 1px 5px;
+        border-radius: 15px;
+        width: 30vw;
+        height: 4vh;
+        background: url('asset/img/icons/IconChar.png') no-repeat;
+        background-position: 3% 48%;
+        background-size: 15px 15px;
+        /*margin: -9px 0 0 0;*/
+        /*line-height:1.8vh;*/
+    }
+
+    .rounded-outlineTime {
+        margin-top: -4px;
+        border: 1px solid #FEBB2F;
+        display: inline-block;
+        padding: 1px 5px;
+        border-radius: 15px;
+        width: 30vw;
+        height: 4vh;
+        background: url('asset/img/icons/IconTime.png') no-repeat;
+        background-position: 3% 48%;
+        background-size: 15px 15px;
+        /*margin: -9px 0 0 0;*/
+    }
+</style>
+
+<div class="" style="align-content:center;text-align:center;">
+    <div style="width:130px;height:130px;margin-left:auto;margin-right:auto; margin-top:10px;">
+        <img ng-src="{{activeIncubator.image_Source}}" style="width:auto; height:130px" />
+    </div>
+</div>
+
+<table style="width:100%;" border="0" cellpadding="0" cellspacing="0" align="center">
+    <tr class="row" id="row_01" style="margin-top:5px;">
+        <td width="50%" align="center">
+            <div>CHARACTER</div>
+            <span class="rounded-outlineChar" style="display: inline-block;">{{activeIncubator.characterPosibility}}</span>
+        </td>
+        <td width="50%" align="center">
+            <div>AMOUNT</div>
+            <span class="rounded-outline" style="font-size:16px; display: inline-block;">{{activeIncubator.playerHave}}</span>
+        </td>
+    </tr>
+    <tr class="row" id="row_02" style="margin-top:5px;">
+        <td width="50%" class="" align="center">
+            <div>TIME</div>
+            <span class="rounded-outlineTime" style="display: inline-block;">{{activeIncubator.durationDetails}}</span>
+        </td>
+        <td width="50%" class="" align="center">
+            <div style="text-align:center"></div><br />
+            <span class="rounded-outline" style="display: inline-block;" ng-show="!isCanHatching">USE IT!</span><span style="display: inline-block;" ng-show="isCanHatching" class="expandIsland clickable " id="expandIsland" ng-click="onHatchingEgg();">USE IT!</span>
+        </td>
+    </tr>
+</table>
+
+
+<div class="" style="margin-top:10px;">
+    <span id="cancelExpandIsland" ng-click="myPopup.close()">TRY LATER</span>
+    <span id="expandIsland" on-tap="onPurchaseIncubator()" ng-click="myPopup.close()">PURCHASE {{activeIncubator.priceInDiamond}}  <i class="icon-diamond"></i></span>
+</div>
+
+<!-- <div style="text-align:center;padding:5px" ng-show="isCanHatching">
+        <span style="display:inline-block;background-color:#FEBB2F;padding:10px;margin:auto;border-radius:20px;box-shadow:1px 1px #fff inset;" class="clickable" ng-click="onHatchingEgg();">Use this to hatch the egg</span>
+    </div>
+</div>-->

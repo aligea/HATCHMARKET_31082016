@@ -1,0 +1,97 @@
+
+skeleton.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Air
+  rotate: false
+  xy: 1392, 1647
+  size: 124, 130
+  orig: 124, 130
+  offset: 0, 0
+  index: -1
+Atea
+  rotate: false
+  xy: 2, 110
+  size: 1081, 1921
+  orig: 1081, 1921
+  offset: 0, 0
+  index: -1
+Bright
+  rotate: false
+  xy: 1085, 1779
+  size: 467, 252
+  orig: 479, 265
+  offset: 6, 7
+  index: -1
+GerakanAir
+  rotate: false
+  xy: 1085, 1328
+  size: 68, 60
+  orig: 68, 60
+  offset: 0, 0
+  index: -1
+Gunung1
+  rotate: false
+  xy: 1085, 1390
+  size: 204, 197
+  orig: 204, 197
+  offset: 0, 0
+  index: -1
+Gunung2
+  rotate: false
+  xy: 1554, 1834
+  size: 260, 197
+  orig: 260, 197
+  offset: 0, 0
+  index: -1
+KepulanAir
+  rotate: false
+  xy: 2, 2
+  size: 108, 34
+  orig: 108, 34
+  offset: 0, 0
+  index: -1
+KepulanAir1
+  rotate: false
+  xy: 375, 74
+  size: 108, 34
+  orig: 108, 34
+  offset: 0, 0
+  index: -1
+KepulanAir2
+  rotate: false
+  xy: 1816, 1997
+  size: 111, 34
+  orig: 111, 34
+  offset: 0, 0
+  index: -1
+KepulanAir3
+  rotate: false
+  xy: 1554, 1798
+  size: 114, 34
+  orig: 114, 34
+  offset: 0, 0
+  index: -1
+KepulanAir4
+  rotate: true
+  xy: 1291, 1484
+  size: 103, 21
+  orig: 103, 21
+  offset: 0, 0
+  index: -1
+Kolam
+  rotate: false
+  xy: 2, 38
+  size: 371, 70
+  orig: 371, 70
+  offset: 0, 0
+  index: -1
+Rainbow
+  rotate: false
+  xy: 1085, 1589
+  size: 305, 188
+  orig: 305, 188
+  offset: 0, 0
+  index: -1

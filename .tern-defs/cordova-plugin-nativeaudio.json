@@ -1,0 +1,23 @@
+{
+    "!name": "cordova-plugin-nativeaudio",
+    "!define": {
+        "!modules": {
+            "nativeaudio": {
+                "setOptions": "fn(options: ?, successCallback: ?, errorCallback: ?)",
+                "preloadSimple": "fn(id: ?, assetPath: ?, successCallback: ?, errorCallback: ?)",
+                "preloadComplex": "fn(id: ?, assetPath: ?, volume: ?, voices: ?, delay: ?, successCallback: ?, errorCallback: ?)",
+                "play": "fn(id: ?, successCallback: ?, errorCallback: ?, completeCallback: ?)",
+                "stop": "fn(id: ?, successCallback: ?, errorCallback: ?)",
+                "loop": "fn(id: ?, successCallback: ?, errorCallback: ?)",
+                "unload": "fn(id: ?, successCallback: ?, errorCallback: ?)",
+                "setVolumeForComplexAsset": "fn(id: ?, volume: ?, successCallback: ?, errorCallback: ?)"
+            }
+        }
+    },
+    "!plugin-version": "3.0.6",
+    "window": {
+        "plugins": {
+            "NativeAudio": "!modules.nativeaudio"
+        }
+    }
+}

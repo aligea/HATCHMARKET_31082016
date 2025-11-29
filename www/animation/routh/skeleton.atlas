@@ -1,0 +1,110 @@
+
+skeleton.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Back
+  rotate: false
+  xy: 2, 47
+  size: 1080, 1920
+  orig: 1080, 1920
+  offset: 0, 0
+  index: -1
+Blink
+  rotate: false
+  xy: 1084, 1327
+  size: 486, 247
+  orig: 486, 247
+  offset: 0, 0
+  index: -1
+Pyramid
+  rotate: false
+  xy: 1084, 1576
+  size: 502, 391
+  orig: 502, 391
+  offset: 0, 0
+  index: -1
+Shine1
+  rotate: false
+  xy: 2, 2
+  size: 185, 43
+  orig: 185, 43
+  offset: 0, 0
+  index: -1
+Shine2
+  rotate: false
+  xy: 1084, 934
+  size: 243, 143
+  orig: 243, 143
+  offset: 0, 0
+  index: -1
+Shine3
+  rotate: false
+  xy: 1808, 1636
+  size: 89, 130
+  orig: 89, 130
+  offset: 0, 0
+  index: -1
+Shine4
+  rotate: false
+  xy: 2004, 1858
+  size: 30, 109
+  orig: 30, 110
+  offset: 0, 0
+  index: -1
+Shine5
+  rotate: false
+  xy: 1588, 1586
+  size: 218, 180
+  orig: 218, 180
+  offset: 0, 0
+  index: -1
+Shine6
+  rotate: false
+  xy: 1084, 883
+  size: 149, 49
+  orig: 149, 49
+  offset: 0, 0
+  index: -1
+Stone
+  rotate: false
+  xy: 1588, 1768
+  size: 414, 199
+  orig: 414, 199
+  offset: 0, 0
+  index: -1
+Sun
+  rotate: true
+  xy: 1332, 1079
+  size: 246, 139
+  orig: 246, 139
+  offset: 0, 0
+  index: -1
+Sun2
+  rotate: false
+  xy: 1084, 1079
+  size: 246, 246
+  orig: 246, 246
+  offset: 0, 0
+  index: -1
+Trash
+  rotate: false
+  xy: 1329, 1011
+  size: 68, 66
+  orig: 68, 66
+  offset: 0, 0
+  index: -1
+
+skeleton2.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Front
+  rotate: false
+  xy: 2, 2
+  size: 1080, 1624
+  orig: 1080, 1624
+  offset: 0, 0
+  index: -1

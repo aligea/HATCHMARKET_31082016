@@ -1,0 +1,113 @@
+﻿<style>
+    .popup-body {
+        background: rgba(255, 255, 255, 0.5);
+        border-bottom-left-radius: 1em;
+        border-bottom-right-radius: 1em;
+        font-size: 10px;
+        padding: 5px;
+    }
+
+    #expandIsland {
+        width: 30vw;
+        display: inline-block;
+        padding: 1px 5px;
+        background: #FEBB2F;
+        border-radius: 15px;
+        color: #fff;
+    }
+
+        #expandIsland.activated, #cancelExpandIsland.activated {
+            transform: scale(0.9);
+        }
+
+    #cancelExpandIsland {
+        width: 30vw;
+        display: inline-block;
+        padding: 5px;
+        color: #FEBB2F;
+    }
+
+    .popup-body .col {
+        padding: 1px;
+        border: 1px solid #FEBB2F;
+        display: inline-block;
+        margin: 1px 2px;
+        border-radius: 10px;
+    }
+
+
+</style>
+<form id="datagold">
+    <div style="position:relative; margin-top:10px;" align="center">
+        <div>FULL NAME</div>
+        <input type="text" id="fullname" style="text-transform: uppercase;text-align:center; border: 1px solid #FEBB2F; width: 50vw; height: 4vh; border-radius: 15px;" required />
+    </div>
+    <div style="position:relative; margin-top:10px;" align="center">
+        <div>EMAIL</div>
+        <input type="text" id="useremail" style="text-transform: uppercase;text-align:center; border: 1px solid #FEBB2F; width: 50vw; height: 4vh; border-radius: 15px;" />
+    </div>
+    <div style="position:relative; margin-top:10px;" align="center">
+        <div>MOBILE NUMBER</div>
+        <input type="text" id="userphonenumber" style="text-transform: uppercase;text-align:center; border: 1px solid #FEBB2F; width: 50vw; height: 4vh; border-radius: 15px;" required />
+    </div>
+    <div style="position:relative; margin-top:10px;" align="center">
+        <div>ADDRESS</div>
+        <input type="text" id="useraddress" style="text-transform: uppercase;text-align:center; border: 1px solid #FEBB2F; width: 50vw; height: 4vh; border-radius: 15px;" />
+    </div>
+    <div style="position:relative; margin-top:10px;" align="center">
+        <div>STATE</div>
+        <select style="text-transform: uppercase; text-align:center; border: 1px solid #FEBB2F; width: 50vw; height: 4vh; border-radius: 15px;">
+            <option value="volvo">Nangroe Aceh Darusalam</option>
+            <option value="saab">Sumatera Utara</option>
+            <option value="mercedes">Sumatera Selatan</option>
+            <option value="audi">Sumatera Barat</option>
+        </select>
+    </div>
+    <div style="position:relative; margin-top:10px;" align="center">
+        <div>CITY</div>
+        <select style="text-transform: uppercase; text-align:center; border: 1px solid #FEBB2F; width: 50vw; height: 4vh; border-radius: 15px;">
+            <option value="aceh">NANGROE ACEH DARUSALAM</option>
+            <option value="sumut">SUMATERA UTARA</option>
+            <option value="sumbar">SUMATERA BARAT</option>
+            <option value="riau">RIAU</option>
+            <option value="jambi">JAMBI</option>
+            <option value="sumsel">SUMATERA SELATAN</option>
+            
+            <!--(20802, 'BENGKULU'),
+            (22328, 'LAMPUNG'),
+            (24993, 'KEPULAUAN BANGKA BELITUNG'),
+            (25405, 'KEPULAUAN RIAU'),
+            (25823, 'DKI JAKARTA'),
+            (26141, 'JAWA BARAT'),
+            (32676, 'JAWA TENGAH'),
+            (41863, 'DAERAH ISTIMEWA YOGYAKARTA'),
+            (42385, 'JAWA TIMUR'),
+            (51578, 'BANTEN'),
+            (53241, 'BALI'),
+            (54020, 'NUSA TENGGARA BARAT'),
+            (55065, 'NUSA TENGGARA TIMUR'),
+            (58285, 'KALIMANTAN BARAT'),
+            (60371, 'KALIMANTAN TENGAH'),
+            (61965, 'KALIMANTAN SELATAN'),
+            (64111, 'KALIMANTAN TIMUR'),
+            (65702, 'SULAWESI UTARA'),
+            (67393, 'SULAWESI TENGAH'),
+            (69268, 'SULAWESI SELATAN'),
+            (72551, 'SULAWESI TENGGARA'),
+            (74716, 'GORONTALO'),
+            (75425, 'SULAWESI BARAT'),
+            (76096, 'MALUKU'),
+            (77085, 'MALUKU UTARA'),
+            (78203, 'PAPUA'),
+            (81877, 'PAPUA BARAT');-->
+        </select>
+    </div>
+    <div style="position:relative; margin-top:10px;" align="center">
+        <div>ZIP CODE</div>
+        <input type="text" id="userzipcode" style="text-transform: uppercase; text-align:center; border: 1px solid #FEBB2F; width: 50vw; height: 4vh; border-radius: 15px;" />
+    </div>
+    <div class="" style="margin-top:20px;">
+        <span id="cancelExpandIsland" ng-click="myPopupUser.close()">reset</span>
+        <span id="expandIsland" ng-clik="showPopupData()">NEXT</span>
+    </div>
+</form>

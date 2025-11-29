@@ -1,0 +1,89 @@
+<div ng-controller="CharCtrl">
+    <section class="titleWrapper">Character</section>
+
+    <div class="pageCharNavWrapper" align="center">
+        <ul class="pageNavChar" id="charPageNav">
+            <li class="active" id="charTab-ALL"><a class="playSound" on-tap="fetchChar('ALL')">ALL</a></li>
+            <li id="charTab-COMMON"><a class="playSound" on-tap="fetchChar('COMMON')">COMMON</a></li>
+            <li id="charTab-RARE"><a class="playSound" on-tap="fetchChar('RARE')">RARE</a> </li>
+            <li id="charTab-EPIC"><a class="playSound" on-tap="fetchChar('EPIC')">EPIC</a></li>
+            <li id="charTab-LEGEND"><a class="playSound" on-tap="fetchChar('LEGEND')">LEGEND</a></li>
+        </ul>
+    </div>
+
+    <!-- Character Layout -->
+    <!-- Page All Character : Start -->
+    <section class="charAreaBorder" id="charAreaBorder" align="center">
+        <div id="charPage-1" class="charPageContent" align="center">
+            <div class="charAreaBorder" align="center">
+                <table align="center">
+                    <tr>
+                        <td style="width:48%" class="">
+                            <!--style="display: table-row;"-->
+                            <div class="charAreaBorder">
+                                <div class="charAreaBorderImage" align="center">
+                                    <!--<img class="fill animatederp" id="charInfoImage" ng-src="{{activeChar.infoImage}}" />-->
+                                    <canvas id="rendererActiveChar" on-tap="changeAnimationStyle()" style="max-width:178px; height: 140px; position:center;" ></canvas>  <!--  width="112" height="140"--> 
+                                    <div class="charText" style="line-height: 2vh" align="center">{{activeChar.name}}</div>
+                                    <div class="levelWrapper" align="center">
+                                        <img ng-src="{{activeChar.level}}" style="line-height: 1vh" />
+                                    </div>
+                                    <div class="charType" style="line-height: 1vh" align="center" id="charType">{{activeChar.type}}</div>
+                                </div>
+                            </div>
+                        </td>
+                        <td style="width:52%">
+                            <div id="AttributeHeader">
+                                <table border="0">
+                                    <tr>
+                                        <td>
+                                            <div class="" align="center">
+                                                <div class="charAttributeHeader" style="text-align: right">ATTRIBUTE:</div>
+                                                <ul class="DetailsChar">
+                                                    <li class="active" id="0"><a style="padding-left: 5vw">LIFESPAN</a></li>
+                                                    <li id="lifespan"><a style="padding-left: 1vw;">{{activeChar.lifespan}}</a></li>
+                                                </ul>
+                                                <ul class="DetailsCharTarget">
+                                                    <li class="active" id="1"><a style="padding-left: 5vw">TARGET</a></li>
+                                                    <li id="target"><a style="padding-left: 1vw;">{{activeChar.target}}</a></li>
+                                                </ul>
+                                                <ul class="DetailsCharAbility">
+                                                    <li class="active" id="2"><a style="padding-left: 5vw">ABILITY</a></li>
+                                                    <li id="ability"><a style="padding-left: 1vw">{{activeChar.ability}}</a></li>
+                                                </ul>
+                                                <ul class="DetailsCharSpeed">
+                                                    <li class="active" id="3"><a style="padding-left: 5vw">SPEED</a></li>
+                                                    <li id="speed"><a style="padding-left: 1vw">{{activeChar.speed}}</a></li>
+                                                </ul>
+                                                <div class="charAttributeHeader" style="text-align: right">SPECIALITY:</div>
+                                                <div class="charBorder" style="line-height: 1.5">{{activeChar.speciality}}</div>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </div>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+            <div id="charItemPage" align="center">
+                <table class="charItemPage" style="width:100%" border="0" cellpadding="0" cellspacing="0" align="center">
+                    <tr class="row" ng-repeat="(idx, dataRow) in dataToView" id="row_{{idx}}">
+                        <td width="20%" ng-class="charWrapper" class="charWrapper" ng-repeat="char in dataRow.dataColumn">
+                            <div class="charWrapper" align="center" id="charWrapper{{char.id}}">
+                                <img on-tap="setActiveChar({{char.id}})" ng-src="asset/img/char/{{char.id}}.png" alt="{{char.name}}" />
+                            </div>
+                        </td>
+                    </tr>
+                    <tr class="row" ng-repeat="(idx, dataRow) in dataToView" id="row_{{idx}}">
+                        <td width="20%" ng-class="charWrapper" class="charWrapper" ng-repeat="char in dataRow.dataColumn">
+                            <div class="charWrapper" align="center" id="charWrapper{{char.id}}">
+                                <img on-tap="" />
+                            </div>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+    </section>
+</div>

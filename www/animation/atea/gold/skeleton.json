@@ -1,0 +1,92 @@
+{
+"skeleton": { "hash": "pHE7yi6kwSKyXJgHfjklkLk+XUo", "spine": "3.4.01", "width": 493, "height": 269.55, "images": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "bling1", "parent": "root", "length": 21.57, "rotation": 89.99, "x": -1.97, "y": 21.31 },
+	{ "name": "bling2", "parent": "root", "length": 21.57, "rotation": 89.99, "x": -1.97, "y": 21.31 },
+	{ "name": "bling3", "parent": "root", "length": 21.57, "rotation": 89.99, "x": -1.97, "y": 21.31 },
+	{ "name": "bling4", "parent": "root", "length": 21.57, "rotation": 89.99, "x": -1.97, "y": 21.31 }
+],
+"slots": [
+	{ "name": "Gold", "bone": "root", "attachment": "Gold" },
+	{ "name": "Bling1", "bone": "bling1", "attachment": "Bling1" },
+	{ "name": "Bling2", "bone": "bling2", "attachment": "Bling2" },
+	{ "name": "Bling3", "bone": "bling3", "attachment": "Bling3" },
+	{ "name": "Bling4", "bone": "bling4", "attachment": "Bling4" }
+],
+"skins": {
+	"default": {
+		"Bling1": {
+			"Bling1": { "x": 82.43, "y": 24.94, "rotation": -89.99, "width": 304, "height": 79 }
+		},
+		"Bling2": {
+			"Bling2": { "x": 171.24, "y": 60, "rotation": -89.99, "width": 210, "height": 187 }
+		},
+		"Bling3": {
+			"Bling3": { "x": 108.26, "y": 34.34, "rotation": -89.99, "width": 435, "height": 113 }
+		},
+		"Bling4": {
+			"Bling4": { "x": 199.29, "y": -27.63, "rotation": -89.99, "width": 291, "height": 122 }
+		},
+		"Gold": {
+			"Gold": { "x": -16.99, "y": 135, "width": 493, "height": 237 }
+		}
+	}
+},
+"animations": {
+	"Bling": {
+		"slots": {
+			"Bling1": {
+				"color": [
+					{ "time": 1.1666, "color": "ffffff7c" },
+					{ "time": 1.3333, "color": "ffffff00" }
+				]
+			},
+			"Bling2": {
+				"color": [
+					{ "time": 1.1666, "color": "ffffff7c" },
+					{ "time": 1.3333, "color": "ffffff00" }
+				]
+			},
+			"Bling3": {
+				"color": [
+					{ "time": 1.1666, "color": "ffffff7c" },
+					{ "time": 1.3333, "color": "ffffff00" }
+				]
+			},
+			"Bling4": {
+				"color": [
+					{ "time": 1.1666, "color": "ffffff7c" },
+					{ "time": 1.3333, "color": "ffffff00" }
+				]
+			}
+		},
+		"bones": {
+			"bling1": {
+				"translate": [
+					{ "time": 0, "x": 26.06, "y": -19.11 },
+					{ "time": 1.3333, "x": -1.73, "y": 24.33 }
+				]
+			},
+			"bling2": {
+				"translate": [
+					{ "time": 0, "x": 57.35, "y": -69.51 },
+					{ "time": 1.3333, "x": 71.25, "y": 20.45 }
+				]
+			},
+			"bling3": {
+				"translate": [
+					{ "time": 0, "x": 20.85, "y": -34.75 },
+					{ "time": 1.3333, "x": 20.85, "y": 24.83 }
+				]
+			},
+			"bling4": {
+				"translate": [
+					{ "time": 0, "x": -19.11, "y": -102.26 },
+					{ "time": 1.3333, "x": 0, "y": -45.21 }
+				]
+			}
+		}
+	}
+}
+}
